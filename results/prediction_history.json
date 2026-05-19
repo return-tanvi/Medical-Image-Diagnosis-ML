@@ -1,0 +1,186 @@
+[
+  {
+    "id": "11B6F3FD",
+    "timestamp": "2026-04-23T22:05:28.143184",
+    "filename": "NORMAL2-IM-0286-0001.jpeg",
+    "diagnosis": "Normal",
+    "confidence": 99.6,
+    "inference_time": 0.414
+  },
+  {
+    "id": "857127E2",
+    "timestamp": "2026-04-23T22:06:06.605498",
+    "filename": "person86_bacteria_429.jpeg",
+    "diagnosis": "Pneumonia",
+    "confidence": 100.0,
+    "inference_time": 0.085
+  },
+  {
+    "id": "CC4EE193",
+    "timestamp": "2026-04-23T22:06:25.200462",
+    "filename": "person96_bacteria_465.jpeg",
+    "diagnosis": "Pneumonia",
+    "confidence": 100.0,
+    "inference_time": 0.095
+  },
+  {
+    "id": "6FE5D9F9",
+    "timestamp": "2026-04-23T22:06:56.985437",
+    "filename": "NORMAL2-IM-0354-0001.jpeg",
+    "diagnosis": "Normal",
+    "confidence": 99.74,
+    "inference_time": 0.119
+  },
+  {
+    "id": "1BEA45E5",
+    "timestamp": "2026-04-23T22:09:50.188096",
+    "filename": "NORMAL2-IM-0195-0001.jpeg",
+    "diagnosis": "Pneumonia",
+    "confidence": 78.88,
+    "inference_time": 0.079
+  },
+  {
+    "id": "C7652161",
+    "timestamp": "2026-04-23T22:10:08.018207",
+    "filename": "IM-0027-0001.jpeg",
+    "diagnosis": "Normal",
+    "confidence": 100.0,
+    "inference_time": 0.234
+  },
+  {
+    "id": "E21263C3",
+    "timestamp": "2026-04-23T22:14:18.644876",
+    "filename": "Y61.jpg",
+    "diagnosis": "Tumor",
+    "confidence": 99.67,
+    "inference_time": 0.042
+  },
+  {
+    "id": "FDB21A04",
+    "timestamp": "2026-04-23T22:48:59.644725",
+    "filename": "Y25.jpg",
+    "diagnosis": "Tumor",
+    "confidence": 100.0,
+    "inference_time": 0.227
+  },
+  {
+    "id": "7F7AC940",
+    "timestamp": "2026-04-24T11:14:58.640559",
+    "filename": "Y9.jpg",
+    "diagnosis": "Tumor",
+    "confidence": 93.99,
+    "inference_time": 0.291
+  },
+  {
+    "id": "BAC0320D",
+    "timestamp": "2026-04-24T11:16:36.243657",
+    "filename": "person1631_virus_2826.jpeg",
+    "diagnosis": "Pneumonia",
+    "confidence": 99.98,
+    "inference_time": 0.094
+  },
+  {
+    "id": "E9466D23",
+    "timestamp": "2026-04-24T11:16:52.663901",
+    "filename": "NORMAL2-IM-0107-0001.jpeg",
+    "diagnosis": "Normal",
+    "confidence": 99.96,
+    "inference_time": 0.173
+  },
+  {
+    "id": "5F00B4D9",
+    "timestamp": "2026-04-24T11:18:26.808578",
+    "filename": "person82_bacteria_402.jpeg",
+    "diagnosis": "Pneumonia",
+    "confidence": 100.0,
+    "inference_time": 0.079
+  },
+  {
+    "id": "67AE772C",
+    "timestamp": "2026-04-24T11:43:14.545424",
+    "filename": "person81_bacteria_398.jpeg",
+    "diagnosis": "Pneumonia",
+    "confidence": 100.0,
+    "inference_time": 0.203
+  },
+  {
+    "id": "752278D0",
+    "timestamp": "2026-04-24T11:56:21.501509",
+    "filename": "person81_bacteria_397.jpeg",
+    "diagnosis": "Pneumonia",
+    "confidence": 100.0,
+    "inference_time": 0.022
+  },
+  {
+    "id": "F7E21AB8",
+    "timestamp": "2026-04-24T11:59:19.127846",
+    "filename": "person81_bacteria_398.jpeg",
+    "diagnosis": "Pneumonia",
+    "confidence": 100.0,
+    "inference_time": 0.023
+  },
+  {
+    "id": "A4335976",
+    "timestamp": "2026-04-24T12:01:11.723035",
+    "filename": "person32_virus_71.jpeg",
+    "diagnosis": "Pneumonia",
+    "confidence": 99.99,
+    "inference_time": 0.048
+  },
+  {
+    "id": "6160C3EB",
+    "timestamp": "2026-04-24T12:03:48.955791",
+    "filename": "Pneumonia_train_0.jpeg",
+    "diagnosis": "Pneumonia",
+    "confidence": 99.13,
+    "inference_time": 0.024
+  },
+  {
+    "id": "5E4B40E0",
+    "timestamp": "2026-04-24T12:05:22.396965",
+    "filename": "person81_bacteria_398.jpeg",
+    "diagnosis": "Pneumonia",
+    "confidence": 100.0,
+    "inference_time": 0.023
+  },
+  {
+    "id": "AEF543EA",
+    "timestamp": "2026-04-24T12:05:28.417263",
+    "filename": "person159_bacteria_747.jpeg",
+    "diagnosis": "Pneumonia",
+    "confidence": 100.0,
+    "inference_time": 0.084
+  },
+  {
+    "id": "BC692B5E",
+    "timestamp": "2026-04-24T12:05:35.851536",
+    "filename": "NORMAL2-IM-0285-0001.jpeg",
+    "diagnosis": "Normal",
+    "confidence": 99.19,
+    "inference_time": 0.03
+  },
+  {
+    "id": "04864D45",
+    "timestamp": "2026-04-24T12:05:59.636842",
+    "filename": "IM-0033-0001.jpeg",
+    "diagnosis": "Normal",
+    "confidence": 100.0,
+    "inference_time": 0.046
+  },
+  {
+    "id": "8172010D",
+    "timestamp": "2026-04-24T12:06:16.167800",
+    "filename": "NORMAL2-IM-0374-0001-0002.jpeg",
+    "diagnosis": "Normal",
+    "confidence": 99.84,
+    "inference_time": 0.034
+  },
+  {
+    "id": "5BE47FAD",
+    "timestamp": "2026-04-24T13:40:08.242236",
+    "filename": "NORMAL2-IM-0285-0001.jpeg",
+    "diagnosis": "Normal",
+    "confidence": 99.19,
+    "inference_time": 0.588
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "model_type": "sklearn_mlp",
+  "backend": "scikit-learn",
+  "classes": [
+    "Normal",
+    "Pneumonia",
+    "Tumor"
+  ],
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "feature_dims": 1893,
+  "architecture": "HOG + Color + Texture features \u2192 MLP(256,128,64) \u2192 softmax",
+  "trained_at": "20260423_215919",
+  "model_path": "C:\\Users\\tanvi\\OneDrive\\Desktop\\3.2\\ml-project\\saved_model\\medical_cnn_sklearn.pkl",
+  "validation_accuracy": 93.74
+}
